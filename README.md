@@ -6,6 +6,12 @@ Currently, it displays scrolling song lyrics when music is playing.
 
 Tested on Android 17. Still under active development, so expect bugs and incomplete features.
 
+## Preview
+
+![Status bar lyrics demo](media/demo.gif)
+
+<img src="media/ui.png" alt="SB Lyrics settings UI" width="320" />
+
 ## Installation
 
 1. Install the APK.
@@ -27,4 +33,3 @@ Hide the text (the clock comes back):
 ```bash
 su -c 'am broadcast -a io.github.rhythmcache.sblyrics.SET -p com.android.systemui'
 ```
-
