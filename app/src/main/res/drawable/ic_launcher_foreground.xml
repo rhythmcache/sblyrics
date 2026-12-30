@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Status bar strip -->
+    <path
+        android:fillColor="#3949AB"
+        android:pathData="M24,48 L84,48 C87.3,48 90,50.7 90,54 L90,62 C90,65.3 87.3,68 84,68 L24,68 C20.7,68 18,65.3 18,62 L18,54 C18,50.7 20.7,48 24,48 Z" />
+    <!-- Text lines inside status bar strip -->
+    <path
+        android:fillColor="#C5CAE9"
+        android:pathData="M26,55 L52,55 C53.1,55 54,55.9 54,57 C54,58.1 53.1,59 52,59 L26,59 C24.9,59 24,58.1 24,57 C24,55.9 24.9,55 26,55 Z" />
+    <!-- Music note over the strip -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,30 L66,56.5 C64.8,55.6 63.3,55 61.5,55 C57.9,55 55,57.9 55,61.5 C55,65.1 57.9,68 61.5,68 C65.1,68 68,65.1 68,61.5 L68,38 L78,35.5 L78,27.5 L66,30 Z" />
+</vector>

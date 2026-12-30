@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SB Lyrics</string>
+
+    <string-array name="color_mode_entries">
+        <item>Follow status bar</item>
+        <item>Custom color</item>
+    </string-array>
+    <string-array name="color_mode_values">
+        <item>follow</item>
+        <item>custom</item>
+    </string-array>
+
+    <string-array name="font_family_entries">
+        <item>Default</item>
+        <item>Sans Serif Medium</item>
+        <item>Sans Serif Light</item>
+        <item>Sans Serif Condensed</item>
+        <item>Serif</item>
+        <item>Monospace</item>
+        <item>Casual</item>
+        <item>Cursive</item>
+    </string-array>
+    <string-array name="font_family_values">
+        <item>default</item>
+        <item>sans-serif-medium</item>
+        <item>sans-serif-light</item>
+        <item>sans-serif-condensed</item>
+        <item>serif</item>
+        <item>monospace</item>
+        <item>casual</item>
+        <item>cursive</item>
+    </string-array>
+
+    <string-array name="gravity_entries">
+        <item>Start</item>
+        <item>Center</item>
+    </string-array>
+    <string-array name="gravity_values">
+        <item>start</item>
+        <item>center</item>
+    </string-array>
+
+    <string-array name="width_mode_entries">
+        <item>Auto-fill to cutout</item>
+        <item>Percent of screen</item>
+    </string-array>
+    <string-array name="width_mode_values">
+        <item>auto</item>
+        <item>percent</item>
+    </string-array>
+
+    <string-array name="marquee_entries">
+        <item>Always scroll</item>
+        <item>Static with ellipsis</item>
+    </string-array>
+    <string-array name="marquee_values">
+        <item>always</item>
+        <item>static</item>
+    </string-array>
+
+    <string-array name="line_animation_entries">
+        <item>None</item>
+        <item>Fade</item>
+        <item>Slide up</item>
+    </string-array>
+    <string-array name="line_animation_values">
+        <item>none</item>
+        <item>fade</item>
+        <item>slide</item>
+    </string-array>
+
+    <string-array name="fallback_entries">
+        <item>Show artist - title</item>
+        <item>Hide lyrics view</item>
+        <item>Show nothing (keep clock)</item>
+    </string-array>
+    <string-array name="fallback_values">
+        <item>artist_title</item>
+        <item>hide</item>
+        <item>nothing</item>
+    </string-array>
+
+    <string-array name="app_filter_mode_entries">
+        <item>Allow all except blocked</item>
+        <item>Only allowed apps</item>
+    </string-array>
+    <string-array name="app_filter_mode_values">
+        <item>blocklist</item>
+        <item>allowlist</item>
+    </string-array>
+</resources>

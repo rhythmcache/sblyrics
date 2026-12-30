@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <SwitchPreferenceCompat
+        android:key="enabled"
+        android:title="Enable status bar lyrics"
+        android:summary="Master switch for status bar lyrics"
+        android:defaultValue="true"
+        app:iconSpaceReserved="false" />
+
+    <PreferenceCategory
+        android:title="Appearance"
+        app:iconSpaceReserved="false">
+
+        <ListPreference
+            android:key="color_mode"
+            android:title="Text color mode"
+            android:entries="@array/color_mode_entries"
+            android:entryValues="@array/color_mode_values"
+            android:defaultValue="follow"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="custom_color"
+            android:title="Custom text color"
+            android:summary="#FFFFFFFF"
+            app:iconSpaceReserved="false" />
+
+        <SeekBarPreference
+            android:key="text_alpha"
+            android:title="Text opacity (%)"
+            android:max="100"
+            app:min="0"
+            android:defaultValue="100"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SeekBarPreference
+            android:key="text_size_sp"
+            android:title="Text size (sp)"
+            android:summary="0 = match clock size"
+            android:max="20"
+            app:min="0"
+            android:defaultValue="0"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false" />
+
+        <ListPreference
+            android:key="font_family"
+            android:title="Font family"
+            android:entries="@array/font_family_entries"
+            android:entryValues="@array/font_family_values"
+            android:defaultValue="default"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="font_bold"
+            android:title="Bold text"
+            android:defaultValue="false"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="font_italic"
+            android:title="Italic text"
+            android:defaultValue="false"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="import_custom_font"
+            android:title="Custom font file (.ttf / .otf)"
+            android:summary="None selected"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="clear_custom_font"
+            android:title="Clear custom font"
+            android:summary="Revert to system font family"
+            app:iconSpaceReserved="false" />
+
+        <ListPreference
+            android:key="gravity"
+            android:title="Text alignment"
+            android:entries="@array/gravity_entries"
+            android:entryValues="@array/gravity_values"
+            android:defaultValue="start"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <ListPreference
+            android:key="width_mode"
+            android:title="Width mode"
+            android:entries="@array/width_mode_entries"
+            android:entryValues="@array/width_mode_values"
+            android:defaultValue="auto"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <SeekBarPreference
+            android:key="width_percent"
+            android:title="Max width (% of screen)"
+            android:max="70"
+            app:min="20"
+            android:defaultValue="45"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SeekBarPreference
+            android:key="padding_start_dp"
+            android:title="Start padding (dp)"
+            android:max="24"
+            app:min="0"
+            android:defaultValue="0"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SeekBarPreference
+            android:key="padding_end_dp"
+            android:title="End padding (dp)"
+            android:max="24"
+            app:min="0"
+            android:defaultValue="0"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="Behavior"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:key="hide_clock"
+            android:title="Hide clock while active"
+            android:summary="Replaces the clock with lyrics when playing"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="hide_notif_icons"
+            android:title="Hide notification icons while active"
+            android:summary="Gives lyrics more horizontal space"
+            android:defaultValue="false"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="show_music_icon"
+            android:title="Show static music note icon"
+            android:summary="Displays a static music note to the left of lyrics"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <ListPreference
+            android:key="marquee"
+            android:title="Long text behavior"
+            android:entries="@array/marquee_entries"
+            android:entryValues="@array/marquee_values"
+            android:defaultValue="always"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <ListPreference
+            android:key="line_animation"
+            android:title="Line change animation"
+            android:entries="@array/line_animation_entries"
+            android:entryValues="@array/line_animation_values"
+            android:defaultValue="none"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <EditTextPreference
+            android:key="empty_line_char"
+            android:title="Empty line symbol"
+            android:defaultValue="♪"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <ListPreference
+            android:key="fallback"
+            android:title="When no synced lyrics found"
+            android:entries="@array/fallback_entries"
+            android:entryValues="@array/fallback_values"
+            android:defaultValue="artist_title"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="Lyrics &amp; Sync"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:key="lyrics_enabled"
+            android:title="Fetch synced lyrics (lrclib)"
+            android:summary="Disable to only show track metadata"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="prefer_synced"
+            android:title="Prefer synced lyrics"
+            android:defaultValue="true"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="sync_offset_ms"
+            android:title="Sync offset"
+            android:summary="0 ms"
+            app:iconSpaceReserved="false" />
+
+        <SeekBarPreference
+            android:key="network_timeout_s"
+            android:title="Network timeout (seconds)"
+            android:max="15"
+            app:min="3"
+            android:defaultValue="8"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="clear_cache"
+            android:title="Clear lyrics cache"
+            android:summary="Delete cached lyrics stored in SystemUI"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="send_test_lyric"
+            android:title="Send test lyric"
+            android:summary="Triggers the status bar view via debug broadcast"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="App Filter &amp; Launcher"
+        app:iconSpaceReserved="false">
+
+        <ListPreference
+            android:key="app_filter_mode"
+            android:title="Filter mode"
+            android:entries="@array/app_filter_mode_entries"
+            android:entryValues="@array/app_filter_mode_values"
+            android:defaultValue="blocklist"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="app_filter_apps"
+            android:title="Select apps"
+            android:summary="0 apps selected"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:key="hide_launcher_icon"
+            android:title="Hide launcher icon"
+            android:summary="Still accessible from LSPosed module settings"
+            android:defaultValue="false"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="About"
+        app:iconSpaceReserved="false">
+
+        <Preference
+            android:key="about_status"
+            android:title="Module active in SystemUI"
+            android:summary="Checking..."
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="about_version"
+            android:title="Version"
+            android:summary="1.2"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="about_repo"
+            android:title="Source repository"
+            android:summary="https://github.com/rhythmcache/sblyrics"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="about_scope"
+            android:title="LSPosed setup"
+            android:summary="Enable SB Lyrics in LSPosed with System UI (com.android.systemui) in scope, then restart SystemUI."
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
